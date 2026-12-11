@@ -1,4 +1,4 @@
-# CODSOFT_TASKNO2
+# CODSOFT_TASKNO_2
 Python Programming Internship task number - 02 (Calculator)
 
 # Lowkey Math Calc
