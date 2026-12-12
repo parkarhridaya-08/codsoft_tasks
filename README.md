@@ -21,22 +21,25 @@ Make sure Python 3 is installed, then run:
 ```bash
 python3 calculator.py
 ```
+# CODSOFT_TASKNO_4
+Python Programming Internship task number - 04 (Rock-Paper-Scissors Game)
 
-## Rock Paper Scissors Shoot
+# Rock - Paper - Scissor - Shoot
 
 A pastel-themed desktop game made with Python and Tkinter. Play against the computer in three-round matches.
 
-### Features
+## Features
 
 - Choose rock, paper, or scissors
 - Computer makes a random choice
-- Shows each round’s moves and result
+- Shows both moves and the result of each round
 - Tracks player, computer, and tie scores
-- Offers another three-round match
+- Asks whether to play another three-round match
 - Includes a nickname prompt and pastel interface
 
-### Run
+## Run the Rock - Paper - Scissor - Shoot Game
+
+Make sure Python 3 is installed, then run:
 
 ```bash
 python3 game.py
-```
