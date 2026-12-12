@@ -1,3 +1,31 @@
+
+# CODSOFT_TASKNO_1
+Python Programming Internship task number - 01 (To-Do List)
+
+# To Do List
+
+A pastel-themed desktop to do list made with Python and Tkinter. Enter your name to create a personal task list, add tasks, and check them off as you finish.
+
+## Features
+
+- Prompts you for your name and displays it in your list title
+- Add and delete tasks
+- Tick off completed tasks and celebrate with a confetti burst
+- Keeps pending tasks above completed tasks
+- Saves tasks locally in a JSON file so they are available next time
+- Start a fresh list with the **Create new list** button
+- Pastel colours, decorative fonts, and a personalized copyright line
+
+
+## Run the To Do List
+
+Make sure Python 3 is installed, then run:
+
+```bash
+python3 list.py
+
+```
+
 # CODSOFT_TASKNO_2
 Python Programming Internship task number - 02 (Calculator)
 
@@ -43,3 +71,4 @@ Make sure Python 3 is installed, then run:
 
 ```bash
 python3 game.py
+
