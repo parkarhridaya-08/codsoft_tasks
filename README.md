@@ -20,3 +20,22 @@ Make sure Python 3 is installed, then run:
 
 ```bash
 python3 calculator.py
+
+## Rock Paper Scissors Shoot
+
+A pastel-themed desktop game made with Python and Tkinter. Play against the computer in three-round matches.
+
+### Features
+
+- Choose rock, paper, or scissors
+- Computer makes a random choice
+- Shows each round’s moves and result
+- Tracks player, computer, and tie scores
+- Offers another three-round match
+- Includes a nickname prompt and pastel interface
+
+### Run
+
+```bash
+python3 game.py
+```
