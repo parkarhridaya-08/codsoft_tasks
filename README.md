@@ -20,6 +20,7 @@ Make sure Python 3 is installed, then run:
 
 ```bash
 python3 calculator.py
+```
 
 ## Rock Paper Scissors Shoot
 
